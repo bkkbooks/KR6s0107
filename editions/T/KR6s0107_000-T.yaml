@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6s0107/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 御請來目錄
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T55/T55n2161.xml
+    old_id: T55n2161
+hash: sha256:5c9dd2a516151319625b64a05c511a716bf3a65f92a830ba3c694a518747e2a2
